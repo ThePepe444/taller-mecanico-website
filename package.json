@@ -1,27 +1,58 @@
 {
-  "name": "taller-mecanica",
-  "version": "0.1.0",
+  "name": "taller-mecanico",
+  "version": "1.0.0",
+  "description": "Sitio web profesional para taller mecánico con Next.js, Tailwind CSS y tecnologías modernas",
+  "keywords": [
+    "taller-mecanico",
+    "mecanica-automotriz",
+    "nextjs",
+    "react",
+    "tailwindcss",
+    "typescript",
+    "framer-motion"
+  ],
+  "author": "Taller Mecánico",
+  "license": "MIT",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build --turbopack",
+    "dev": "next dev",
+    "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "next": "15.5.2"
+    "@headlessui/react": "^1.7.17",
+    "framer-motion": "^10.16.4",
+    "lucide-react": "^0.263.1",
+    "next": "14.2.5",
+    "postprocessing": "^6.37.7",
+    "react": "^18",
+    "react-dom": "^18",
+    "three": "^0.179.1"
   },
   "devDependencies": {
-    "typescript": "^5",
     "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
-    "eslint": "^9",
-    "eslint-config-next": "15.5.2",
-    "@eslint/eslintrc": "^3"
-  }
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/three": "^0.179.0",
+    "autoprefixer": "^10.4.14",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.5",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/taller-mecanico.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tu-usuario/taller-mecanico/issues"
+  },
+  "homepage": "https://tallermecanico.cl"
 }
